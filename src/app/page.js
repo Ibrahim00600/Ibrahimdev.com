@@ -15,13 +15,13 @@ export default function Home() {
       <section className="section hero-section">
         <div className="container hero-grid">
           <div className="hero-content">
-            <p className="hero-subtitle">Engineering the Future</p>
+            <p className="hero-subtitle">Engineering & Design</p>
             <h1 className="hero-title">
-              Hi, I'm Ibrahim.<br />
-              I build <span className="text-gradient">high-performance</span> digital products.
+              Hi, I'm Ibrahim Yusuf.<br />
+              <span className="text-gradient">Software Developer</span>
             </h1>
             <p className="hero-desc">
-              I am a software engineer specializing in building premium web applications, full-stack architectures, and AI integrations. Focused on speed, aesthetics, and robust code.
+              I am a software engineer and digital designer based in Nigeria. Balancing the logical world of code with the creative world of visual communication, I specialize in building functional web applications while delivering high-impact branding assets.
             </p>
             <div className="hero-actions">
               <Link href="/projects" className="btn btn-primary">
@@ -38,7 +38,19 @@ export default function Home() {
             <div className="hero-graphic-container">
               <div className="hero-graphic-circle"></div>
               <div className="hero-graphic-circle-inner"></div>
-              <div className="hero-graphic-brackets">&lt;/&gt;</div>
+              <img 
+                src="/ibrahim.jpg" 
+                alt="Ibrahim Yusuf" 
+                style={{
+                  width: "100%",
+                  height: "100%",
+                  objectFit: "cover",
+                  borderRadius: "var(--radius-lg)",
+                  position: "relative",
+                  zIndex: 2,
+                  border: "2px solid var(--primary)"
+                }}
+              />
             </div>
           </div>
         </div>

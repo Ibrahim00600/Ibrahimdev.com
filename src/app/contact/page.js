@@ -84,7 +84,7 @@ export default function Contact() {
               </div>
               <div className="contact-detail-text">
                 <h4>Email</h4>
-                <p>hello@ibrahimdev.com</p>
+                <p>yusufyusufibrahim40@gmail.com</p>
               </div>
             </div>
           </div>
@@ -96,7 +96,7 @@ export default function Contact() {
               </div>
               <div className="contact-detail-text">
                 <h4>Location</h4>
-                <p>London, United Kingdom</p>
+                <p>Lugbe, Abuja, Nigeria</p>
               </div>
             </div>
           </div>

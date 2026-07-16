@@ -67,8 +67,8 @@ export default function Footer() {
         {/* Contact Info */}
         <div className="footer-contact">
           <h3>Contact</h3>
-          <p>Email: hello@ibrahimdev.com</p>
-          <p>Location: London, United Kingdom</p>
+          <p>Email: yusufyusufibrahim40@gmail.com</p>
+          <p>Location: Lugbe, Abuja, Nigeria</p>
         </div>
       </div>
 

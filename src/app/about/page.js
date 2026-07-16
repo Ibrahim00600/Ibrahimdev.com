@@ -34,7 +34,7 @@ export default function About() {
         <div className="about-img-container">
           <div 
             className="about-img" 
-            style={{ backgroundImage: `url('https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=600&auto=format&fit=crop')` }}
+            style={{ backgroundImage: `url('/ibrahim.jpg')` }}
           >
             <div className="about-img-overlay"></div>
           </div>
@@ -42,15 +42,15 @@ export default function About() {
 
         {/* Right Side: Bio Narrative */}
         <div className="about-bio">
-          <h2>I am a software builder based in London.</h2>
+          <h2>I am a software engineer and digital designer based in Nigeria.</h2>
           <p>
-            I specialize in crafting premium web applications that fuse visual elegance with high-performance infrastructure. My passion lies in resolving complex scalability issues, setting up efficient APIs, and implementing pixel-perfect frontend layouts.
+            I hold a BSc in Software Engineering from Newgate University Minna, Niger State. Balancing the logical world of code with the creative world of visual communication, I specialize in building functional web applications while delivering high-impact graphic and branding assets.
           </p>
           <p>
-            With over five years of experience in modern JavaScript ecosystems, I build solutions using React, Next.js, Node.js, and cloud orchestration. I believe that good software isn't just functional; it's clean, intuitive, and satisfying to use.
+            I bridge structure and aesthetics, utilizing modern frameworks like Next.js (React) and Node.js alongside design platforms like Figma to map out seamless user experiences and construct clean, efficient system architectures.
           </p>
           <p>
-            When I'm not coding, you can find me exploring the latest AI developments, writing tech blog posts, or contributing to open-source libraries.
+            Beyond standard development, I help businesses establish their visual identity by crafting professional product labels, packaging designs, corporate banners, and promotional materials.
           </p>
 
           <div style={{ marginTop: "1rem" }}>
